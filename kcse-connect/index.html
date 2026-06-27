@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KCSE Study Connect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>KCSE <span class="highlight">Connect</span></h1>
+        <nav>
+            <button id="loginBtn">Login / Sign Up</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="forum-section">
+            <h2>Discussion Forum</h2>
+            <div class="ask-box">
+                <input type="text" id="subjectInput" placeholder="Subject (e.g., Physics, History)">
+                <textarea id="questionInput" placeholder="Ask your revision question here..."></textarea>
+                <button id="postBtn">Post Question</button>
+            </div>
+            
+            <div id="questionsFeed">
+                <div class="card">
+                    <h3>Physics - Gas Laws</h3>
+                    <p>Can someone explain Charles' Law with a practical example?</p>
+                    <span class="author">Posted by: Anonymous</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="resources-section">
+            <h2>Revision Resources (Click to Generate AI Notes)</h2>
+            <div class="resources-list">
+                
+                <div class="resource-item" data-subject="Chemistry: Periodic Table Trends">
+                    <h3>📚 Chemistry: Periodic Table Trends</h3>
+                    <div class="ai-notes"><p class="hint">Click to generate full AI notes & prediction questions...</p></div>
+                </div>
+
+                <div class="resource-item" data-subject="Computer Studies: CPU Components">
+                    <h3>📚 Computer Studies: CPU Components</h3>
+                    <div class="ai-notes"><p class="hint">Click to generate full AI notes & prediction questions...</p></div>
+                </div>
+
+                <div class="resource-item" data-subject="History: National Budget Process">
+                    <h3>📚 History: National Budget Process</h3>
+                    <div class="ai-notes"><p class="hint">Click to generate full AI notes & prediction questions...</p></div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
